@@ -136,5 +136,6 @@ fn main() {
 //still just working on a basic calculator
 //iterators
 
-
+//watched the youtube videos from the 
+//letsgetrusty youtube channel rust playlist
 
