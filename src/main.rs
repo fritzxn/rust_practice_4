@@ -84,7 +84,7 @@ fn main() {
     println!("borrows here {list:?}");
 
     let list = vec![1,2,3];
-    println!("nefore deifinig closure {list:?}");
+    println!("before definig closure {list:?}");
 
     thread::spawn(move || println!("" from thread {list:?}))
     .join()
@@ -131,6 +131,13 @@ fn main() {
 
     list.sort_by_key(|r| r.width);
     println!("{list:#?}");
+
+    let mut num_sort_operations = 0;
+    list.sort_by_key(|r| {
+        num_sort_operations += 1;
+        r.width
+    });
+    println!("{list:#?}, sorted in {num_sort_operations} operations");
 }
 
 //still just working on a basic calculator
@@ -138,4 +145,3 @@ fn main() {
 
 //watched the youtube videos from the 
 //letsgetrusty youtube channel rust playlist
-
