@@ -122,7 +122,7 @@ struct Rectangle {
     width: u32,
 }
 
-fn main() {
+/* fn main() {
     let mut list = [
         Rectangle {width: 10, height: 1},
         Rectangle {width:3, height: 5},
@@ -138,10 +138,55 @@ fn main() {
         r.width
     });
     println!("{list:#?}, sorted in {num_sort_operations} operations");
-}
+
 
 //still just working on a basic calculator
 //iterators
 
+
 //watched the youtube videos from the 
 //letsgetrusty youtube channel rust playlist
+
+} */
+
+fn main() {
+
+
+    let v1 = vec![1,2,3];
+
+    let v1_iter = v1.iter();
+
+    for val in v1_iter {
+        println!("got: {val}");
+}
+
+let v1 = vec![1,2,3];
+
+let v2: Vec<_> = v1.iter().map(|x| x + 1).collect();
+
+assert_eq!(v2, vec![2,3,4]);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+
